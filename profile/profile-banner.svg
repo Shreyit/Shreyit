@@ -34,7 +34,7 @@
     <g font-family="system-ui, sans-serif">
       <text x="48" y="78" font-size="20" font-weight="700" letter-spacing="3" fill="#a6e3a1">AI / MLOPS</text>
       <text x="45" y="146" font-size="68" font-weight="750" letter-spacing="-2" fill="#edf8ee">Shreyit Sinha</text>
-      <text x="48" y="189" font-size="23" fill="#bac2de"><tspan fill="#94e2d5">Applied ML</tspan> · <tspan fill="#f9e2af">LLM Evaluation</tspan> · <tspan fill="#a6e3a1">Data Pipelines</tspan></text>
+      <text x="48" y="189" font-size="19" fill="#bac2de"><tspan fill="#94e2d5">Applied ML</tspan> · <tspan fill="#f9e2af">LLM Evaluation</tspan> · <tspan fill="#a6e3a1">Data Pipelines</tspan></text>
     </g>
   </g>
 </svg>

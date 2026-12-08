@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/profile-header.svg" width="960" alt="Shreyit Sinha · AI / MLOps · Applied ML · LLM Evaluation · Data Pipelines" />
+  <img src="./profile/profile-banner.svg" width="960" alt="Shreyit Sinha · AI / MLOps · Applied ML · LLM Evaluation · Data Pipelines" />
 </p>
 
 <p align="center">
