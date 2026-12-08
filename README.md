@@ -11,6 +11,12 @@
 ## Selected Projects
 
 <p align="center">
+  <a href="https://github.com/Shreyit/nyc-taxi-ml"><img src="./profile/project-nyc-taxi.svg" width="260" alt="NYC Taxi ML · Predict trip duration and fare" /></a>
+  <a href="https://github.com/Shreyit/dashboard_vulnarbility_tourism"><img src="./profile/project-tourism.svg" width="260" alt="Tourism Vulnerability · Mapping tourism risk in Nainital" /></a>
+  <a href="https://github.com/Shreyit/emission-analysis-dashboard"><img src="./profile/project-emissions.svg" width="260" alt="Emissions Dashboard · Egypt’s CO₂ and climate data" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Shreyit/chromolaena-invasion-frontier"><img src="./profile/project-maxent.svg" width="260" alt="View Habitat Suitability research · Geospatial ML with MaxEnt" /></a>
   <a href="https://github.com/Shreyit/blitz_landing"><img src="./profile/project-blitz.svg" width="260" alt="View Bachelor’s BLITZ repository · Live sports auction and rosters" /></a>
   <a href="https://sankhya-timeline.vercel.app/"><img src="./profile/project-sankhya.svg" width="260" alt="Open Sankhya Timeline · Festival site and recap archive" /></a>
