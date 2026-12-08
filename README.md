@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="#selected-projects">Projects</a> ·
-  <a href="#technologies">Technologies</a> ·
-  <a href="#connect">Connect</a>
+  <a href="#selected-projects"><img src="./profile/nav-projects.svg" width="101" height="36" alt="Projects" /></a>
+  <a href="#technologies"><img src="./profile/nav-technologies.svg" width="129" height="36" alt="Technologies" /></a>
+  <a href="#connect"><img src="./profile/nav-connect.svg" width="97" height="36" alt="Connect" /></a>
 </p>
 
 ## Selected Projects
