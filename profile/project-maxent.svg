@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
   <title id="title">Habitat suitability</title>
   <desc id="desc">Geospatial ML with MaxEnt. View research.</desc>
-  <rect x="1" y="1" width="290" height="130" rx="4" fill="#101c14" stroke="#395a43"/>
-  <rect x="19" y="17" width="38" height="35" rx="3" fill="#193021" stroke="#9cda9f" stroke-opacity=".5"/>
-  <g transform="translate(20 18) scale(.68)" fill="none" stroke="#9cda9f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="290" height="130" rx="4" fill="#101c14" stroke="#42654a"/>
+  <path d="M20 1h42" stroke="#a6e3a1" stroke-width="2"/>
+  <rect x="19" y="17" width="38" height="35" rx="3" fill="#193021" stroke="#a6e3a1" stroke-opacity=".5"/>
+  <g transform="translate(20 18) scale(.68)" fill="none" stroke="#a6e3a1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="m10 31 12-17 7 9 6-5 10 13M14 37h27m-22-9 3 3 4-5"/><circle cx="35" cy="13" r="2.5"/>
   </g>
-  <text x="68" y="41" fill="#edf8ee" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Habitat suitability</text>
-  <text x="19" y="77" fill="#b7cdb9" font-family="system-ui, sans-serif" font-size="15">Geospatial ML with MaxEnt</text>
-  <path d="M19 91h254" stroke="#2c4835"/>
-  <text x="19" y="114" fill="#9cda9f" font-family="monospace" font-size="13" font-weight="600">View research</text>
-  <path d="M263 113l9-9m-7 0h7v7" fill="none" stroke="#9cda9f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="41" fill="#eff1f9" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Habitat suitability</text>
+  <text x="19" y="77" fill="#bac2de" font-family="system-ui, sans-serif" font-size="15">Geospatial ML with MaxEnt</text>
+  <path d="M19 91h254" stroke="#42654a"/>
+  <text x="19" y="114" fill="#a6e3a1" font-family="monospace" font-size="13" font-weight="600">View research</text>
+  <path d="M263 113l9-9m-7 0h7v7" fill="none" stroke="#a6e3a1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
