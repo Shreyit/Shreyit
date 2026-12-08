@@ -3,11 +3,15 @@
   <defs>
     <clipPath id="frame"><rect width="960" height="248" rx="6"/></clipPath>
     <linearGradient id="background" x2="100%" y2="100%">
-      <stop stop-color="#0e1915"/><stop offset="1" stop-color="#192b20"/>
+      <stop stop-color="#080f0b"/><stop offset="1" stop-color="#111f16"/>
     </linearGradient>
     <linearGradient id="light">
-      <stop stop-color="#71a469"/><stop offset=".5" stop-color="#b9d68a"/><stop offset="1" stop-color="#ecc878"/>
+      <stop stop-color="#579d67"/><stop offset=".5" stop-color="#9cda9f"/><stop offset="1" stop-color="#c9ffc8"/>
     </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .68  0 0 0 0 .91  0 0 0 0 .70  .25 .25 .25 0 0"/>
+    </filter>
     <style>
       .pulse { animation: travel 12s linear infinite; }
       @keyframes travel { to { stroke-dashoffset: -864; } }
@@ -16,17 +20,18 @@
   </defs>
   <g clip-path="url(#frame)">
     <path d="M0 0h960v248H0z" fill="url(#background)"/>
-    <path d="M960 0H786L616 170H510l-78 78h528Z" fill="#213b2c"/>
-    <path d="M960 18H837L645 210H541l-38 38h457Z" fill="#314a31"/>
-    <path d="M960 50h-78L684 248h276Z" fill="#4b5330"/>
-    <path d="M960 92h-48L756 248h204Z" fill="#594c2c"/>
+    <path d="M960 0H786L616 170H510l-78 78h528Z" fill="#12291b"/>
+    <path d="M960 18H837L645 210H541l-38 38h457Z" fill="#1b3824"/>
+    <path d="M960 50h-78L684 248h276Z" fill="#244830"/>
+    <path d="M960 92h-48L756 248h204Z" fill="#315a3b"/>
     <path d="M786 0 616 170H510l-78 78M960 18H837L645 210H541l-38 38M960 50h-78L684 248" stroke="url(#light)" opacity=".38" fill="none"/>
     <path class="pulse" d="M786 0 616 170H510l-78 78M960 50h-78L684 248" stroke="url(#light)" stroke-width="3" stroke-dasharray="24 120" fill="none"/>
+    <rect width="960" height="248" filter="url(#grain)" opacity=".10"/>
     <g font-family="system-ui, sans-serif">
-      <text x="48" y="78" font-size="20" font-weight="700" letter-spacing="3" fill="#c4da96">AI / MLOPS</text>
-      <text x="45" y="146" font-size="68" font-weight="750" letter-spacing="-2" fill="#f5efda">Shreyit Sinha</text>
-      <text x="48" y="189" font-size="23" fill="#e6ce8e">LLM evaluation · Render automation · Geospatial ML</text>
+      <text x="48" y="78" font-size="20" font-weight="700" letter-spacing="3" fill="#a9e3ab">AI / MLOPS</text>
+      <text x="45" y="146" font-size="68" font-weight="750" letter-spacing="-2" fill="#edf8ee">Shreyit Sinha</text>
+      <text x="48" y="189" font-size="23" fill="#b5dfb5">LLM evaluation · Render automation · Geospatial ML</text>
     </g>
   </g>
-  <rect x="1" y="1" width="958" height="246" rx="5" fill="none" stroke="#53684b" stroke-width="2"/>
+  <rect x="1" y="1" width="958" height="246" rx="5" fill="none" stroke="#395a43" stroke-width="2"/>
 </svg>

@@ -2,7 +2,7 @@
   <defs>
     <clipPath id="frame"><rect width="960" height="94" rx="6"/></clipPath>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
-      <stop stop-color="#71a469"/><stop offset=".5" stop-color="#b9d68a"/><stop offset="1" stop-color="#ecc878"/>
+      <stop stop-color="#579d67"/><stop offset=".5" stop-color="#9cda9f"/><stop offset="1" stop-color="#c9ffc8"/>
     </linearGradient>
     <style>
       .pulse { animation: travel 15s linear infinite; }
@@ -11,13 +11,13 @@
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <path d="M0 0h960v94H0z" fill="#0e1915"/>
-    <path d="M0 45h234l42-42h224l44 44h182l44-44h190v91H0Z" fill="#213b2c"/>
-    <path d="M0 65h243l42-42h206l45 45h198l44-44h182v70H0Z" fill="#314a31"/>
-    <path d="M0 84h252l42-42h190l44 44h215l44-44h173v52H0Z" fill="#484e2e"/>
-    <path d="M538 94h223l44-44h155v44Z" fill="#594c2c"/>
+    <path d="M0 0h960v94H0z" fill="#080f0b"/>
+    <path d="M0 45h234l42-42h224l44 44h182l44-44h190v91H0Z" fill="#12291b"/>
+    <path d="M0 65h243l42-42h206l45 45h198l44-44h182v70H0Z" fill="#1b3824"/>
+    <path d="M0 84h252l42-42h190l44 44h215l44-44h173v52H0Z" fill="#244830"/>
+    <path d="M538 94h223l44-44h155v44Z" fill="#315a3b"/>
     <path d="M0 45h234l42-42h224l44 44h182l44-44h190M0 84h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".38" fill="none"/>
     <path class="pulse" d="M0 45h234l42-42h224l44 44h182l44-44h190" stroke="url(#light)" stroke-width="3" stroke-dasharray="28 132" fill="none"/>
   </g>
-  <rect x="1" y="1" width="958" height="92" rx="5" fill="none" stroke="#53684b" stroke-width="2"/>
+  <rect x="1" y="1" width="958" height="92" rx="5" fill="none" stroke="#395a43" stroke-width="2"/>
 </svg>

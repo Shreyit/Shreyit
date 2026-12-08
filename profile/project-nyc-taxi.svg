@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
   <title id="title">NYC Taxi ML</title>
   <desc id="desc">Predict trip duration and fare. View repository.</desc>
-  <rect x="1" y="1" width="290" height="130" rx="4" fill="#172218" stroke="#53684b"/>
-  <rect x="19" y="17" width="38" height="35" rx="3" fill="#263727" stroke="#b9d68a" stroke-opacity=".5"/>
-  <g transform="translate(20 18) scale(.68)" fill="none" stroke="#b9d68a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="290" height="130" rx="4" fill="#101c14" stroke="#395a43"/>
+  <rect x="19" y="17" width="38" height="35" rx="3" fill="#193021" stroke="#9cda9f" stroke-opacity=".5"/>
+  <g transform="translate(20 18) scale(.68)" fill="none" stroke="#9cda9f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 32v-9l5-9h22l5 9v9H10Zm0-9h32M15 32v4m22-4v4M22 14v-4h8v4"/><path d="M15 27h2m18 0h2"/>
   </g>
-  <text x="68" y="41" fill="#f5efda" font-family="system-ui, sans-serif" font-size="20" font-weight="700">NYC Taxi ML</text>
-  <text x="19" y="77" fill="#c6d4b8" font-family="system-ui, sans-serif" font-size="15">Predict trip duration and fare</text>
-  <path d="M19 91h254" stroke="#3e503c"/>
-  <text x="19" y="114" fill="#b9d68a" font-family="monospace" font-size="13" font-weight="600">View repository</text>
-  <path d="M263 113l9-9m-7 0h7v7" fill="none" stroke="#b9d68a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="41" fill="#edf8ee" font-family="system-ui, sans-serif" font-size="20" font-weight="700">NYC Taxi ML</text>
+  <text x="19" y="77" fill="#b7cdb9" font-family="system-ui, sans-serif" font-size="15">Predict trip duration and fare</text>
+  <path d="M19 91h254" stroke="#2c4835"/>
+  <text x="19" y="114" fill="#9cda9f" font-family="monospace" font-size="13" font-weight="600">View repository</text>
+  <path d="M263 113l9-9m-7 0h7v7" fill="none" stroke="#9cda9f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

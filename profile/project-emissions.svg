@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
   <title id="title">Emissions Dashboard</title>
   <desc id="desc">Egypt’s CO₂ and climate data. View repository.</desc>
-  <rect x="1" y="1" width="290" height="130" rx="4" fill="#172218" stroke="#53684b"/>
-  <rect x="19" y="17" width="38" height="35" rx="3" fill="#263727" stroke="#edb47e" stroke-opacity=".5"/>
-  <g transform="translate(20 18) scale(.68)" fill="none" stroke="#edb47e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1" y="1" width="290" height="130" rx="4" fill="#101c14" stroke="#395a43"/>
+  <rect x="19" y="17" width="38" height="35" rx="3" fill="#193021" stroke="#c9ffc8" stroke-opacity=".5"/>
+  <g transform="translate(20 18) scale(.68)" fill="none" stroke="#c9ffc8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 12v24h31M18 30v-5m8 5V18m8 12V13m8 17V21"/>
   </g>
-  <text x="68" y="41" fill="#f5efda" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Emissions Dashboard</text>
-  <text x="19" y="77" fill="#c6d4b8" font-family="system-ui, sans-serif" font-size="15">Egypt’s CO₂ and climate data</text>
-  <path d="M19 91h254" stroke="#3e503c"/>
-  <text x="19" y="114" fill="#edb47e" font-family="monospace" font-size="13" font-weight="600">View repository</text>
-  <path d="M263 113l9-9m-7 0h7v7" fill="none" stroke="#edb47e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="41" fill="#edf8ee" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Emissions Dashboard</text>
+  <text x="19" y="77" fill="#b7cdb9" font-family="system-ui, sans-serif" font-size="15">Egypt’s CO₂ and climate data</text>
+  <path d="M19 91h254" stroke="#2c4835"/>
+  <text x="19" y="114" fill="#c9ffc8" font-family="monospace" font-size="13" font-weight="600">View repository</text>
+  <path d="M263 113l9-9m-7 0h7v7" fill="none" stroke="#c9ffc8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
