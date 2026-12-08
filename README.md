@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/profile-banner.svg" width="960" alt="Shreyit Sinha · AI / MLOps · Applied ML · LLM Evaluation · Data Pipelines" />
+  <img src="./profile/stack-banner.svg" width="960" alt="Shreyit Sinha · AI / MLOps · Applied ML · LLM Evaluation · Data Pipelines" />
 </p>
 
 <p align="center">
@@ -108,7 +108,7 @@
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=Shreyit&amp;hide_border=true&amp;background=1E1E2E&amp;stroke=45475A&amp;ring=F5C2E7&amp;fire=F9E2AF&amp;currStreakLabel=F5C2E7&amp;currStreakNum=F9E2AF&amp;sideLabels=94E2D5&amp;sideNums=89B4FA&amp;dates=BAC2DE"
+    src="https://streak-stats.demolab.com/?user=Shreyit&amp;hide_border=true&amp;border_radius=6&amp;background=35,080F0B,111F16,143529,20434A,2B3D60,483D62&amp;stroke=596A8B&amp;ring=94E2D5&amp;fire=F9E2AF&amp;currStreakLabel=A6E3A1&amp;currStreakNum=F9E2AF&amp;sideLabels=94E2D5&amp;sideNums=EDF8EE&amp;dates=BAC2DE"
     alt="GitHub contribution streak showing total contributions, current streak, and longest streak"
   />
 </p>
