@@ -19,5 +19,4 @@
     <path d="M0 45h234l42-42h224l44 44h182l44-44h190M0 84h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".38" fill="none"/>
     <path class="pulse" d="M0 45h234l42-42h224l44 44h182l44-44h190" stroke="url(#light)" stroke-width="3" stroke-dasharray="28 132" fill="none"/>
   </g>
-  <rect x="1" y="1" width="958" height="92" rx="5" fill="none" stroke="#395a43" stroke-width="2"/>
 </svg>
