@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Shreyit/chromolaena-invasion-frontier"><img src="./profile/project-maxent.svg" width="260" alt="View Habitat Suitability research · Geospatial ML with MaxEnt" /></a>
   <a href="https://github.com/Shreyit/blitz_landing"><img src="./profile/project-blitz.svg" width="260" alt="View Bachelor’s BLITZ repository · Live sports auction and rosters" /></a>
-  <a href="https://sankhya-timeline.vercel.app/"><img src="./profile/project-sankhya.svg" width="260" alt="Open Sankhya Timeline · Official landing page of Sankhya" /></a>
+  <a href="https://github.com/Shreyit/rinn-microcredit-risk"><img src="./profile/project-rinn.svg" width="260" alt="Rinn Microcredit Risk · ML for microloan default risk" /></a>
 </p>
 
 <h2 align="center">Technologies</h2>
