@@ -145,5 +145,5 @@
 </p>
 
 <p align="center">
-  <img src="./profile/shell-commands.svg" width="960" alt="Animated shell commands for sudo, Homebrew, Git, and Python" />
+  <img src="./profile/footer-pipeline.svg" width="960" alt="Animated shell commands for sudo, Homebrew, Git, and Python" />
 </p>

@@ -2,10 +2,10 @@
   <defs>
     <clipPath id="frame"><rect width="960" height="116" rx="6"/></clipPath>
     <linearGradient id="channel" gradientUnits="userSpaceOnUse" x1="0" x2="960">
-      <stop stop-color="#143529"/>
-      <stop offset=".34" stop-color="#20434a"/>
-      <stop offset=".68" stop-color="#2b3d60"/>
-      <stop offset="1" stop-color="#483d62"/>
+      <stop stop-color="#245a43"/>
+      <stop offset=".34" stop-color="#276674"/>
+      <stop offset=".68" stop-color="#3c558b"/>
+      <stop offset="1" stop-color="#724f83"/>
     </linearGradient>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
       <stop stop-color="#a6e3a1"/>
