@@ -37,6 +37,13 @@ I build retrieval and LLM evaluation pipelines, automate video and animation ren
 ## GitHub Activity
 
 <p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Shreyit&amp;theme=gruvbox&amp;hide_border=true&amp;background=141D16&amp;ring=71A469&amp;fire=E7D280&amp;currStreakLabel=E7D280&amp;sideLabels=F5EFDA&amp;sideNums=F5EFDA&amp;dates=C6D4B8"
+    alt="GitHub contribution streak showing total contributions, current streak, and longest streak"
+  />
+</p>
+
+<p align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
@@ -52,16 +59,6 @@ I build retrieval and LLM evaluation pipelines, automate video and animation ren
     />
   </picture>
 </p>
-
-<details>
-  <summary>Contribution streak</summary>
-  <p align="center">
-    <img
-      src="https://streak-stats.demolab.com/?user=Shreyit&amp;theme=gruvbox&amp;hide_border=true&amp;background=141D16&amp;ring=71A469&amp;fire=E7D280&amp;currStreakLabel=E7D280&amp;sideLabels=F5EFDA&amp;sideNums=F5EFDA&amp;dates=C6D4B8"
-      alt="GitHub contribution streak"
-    />
-  </p>
-</details>
 
 ## GitHub Trophies
 
