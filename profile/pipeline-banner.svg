@@ -19,6 +19,12 @@
       <stop offset=".55" stop-color="#060c0a" stop-opacity=".62"/>
       <stop offset="1" stop-color="#060c0a" stop-opacity=".82"/>
     </linearGradient>
+    <linearGradient id="channel" gradientUnits="userSpaceOnUse" x1="0" x2="960">
+      <stop stop-color="#245a43"/>
+      <stop offset=".34" stop-color="#276674"/>
+      <stop offset=".68" stop-color="#3c558b"/>
+      <stop offset="1" stop-color="#724f83"/>
+    </linearGradient>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
       <stop stop-color="#a6e3a1"/>
       <stop offset=".28" stop-color="#94e2d5"/>
@@ -26,13 +32,13 @@
       <stop offset=".78" stop-color="#f5c2e7"/>
       <stop offset="1" stop-color="#f9e2af"/>
     </linearGradient>
-    <path id="track" d="M-48 246H154l26-26h181l26 26h185l26-26h181l26 26h203"/>
+    <path id="track" d="M-48 243H155l29-29h174l29 29h185l29-29h175l29 29H1008"/>
     <filter id="grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
       <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="2" seed="11"/>
       <feColorMatrix type="matrix" values="0 0 0 0 .68  0 0 0 0 .91  0 0 0 0 .70  .25 .25 .25 0 0"/>
     </filter>
 
-    <rect id="tool-tile" x="-21" y="-21" width="42" height="42" rx="8" fill="#111b18" stroke="currentColor"/>
+    <rect id="tool-tile" x="-18" y="-18" width="36" height="36" rx="7" fill="#111b18" stroke="currentColor"/>
     <path id="python-half" d="M14 1C9 1 6 2.5 6 6v3h9v2H5c-3 0-4 2.6-4 5.5C1 20 2.8 22 6 22h2v-4c0-2.8 2.3-5 5-5h6c2.8 0 5-2.2 5-5V6c0-3.5-4-5-10-5Z"/>
     <g id="tool-python" color="#89b4fa">
       <use href="#tool-tile"/>
@@ -84,14 +90,12 @@
   <g clip-path="url(#frame)">
     <g clip-path="url(#above-track)">
       <rect width="960" height="282" fill="url(#background)"/>
-      <path d="M0 222h143l32-32h190l35 35h159l35-35h188l32 32h146v60H0Z" fill="#143529" opacity=".38"/>
-      <path d="M0 260h160l30-30h159l30 30h200l30-30h156l30 30h165v22H0Z" fill="#20434a" opacity=".42"/>
-      <path d="M0 277h171l25-25h147l27 27h219l27-27h144l25 25h175v5H0Z" fill="#2b3d60" opacity=".48"/>
       <rect y="177" width="960" height="105" fill="url(#track-shade)"/>
       <rect width="960" height="282" filter="url(#grain)" opacity=".10"/>
     </g>
-    <path d="M0 263h155l29-29h174l29 29h185l29-29h175l29 29h155" fill="none" stroke="url(#light)" stroke-opacity=".33"/>
-    <use href="#track" fill="none" stroke="url(#light)" stroke-opacity=".83" stroke-width="1.5"/>
+    <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960V263H805l-29-29H601l-29 29H387l-29-29H184l-29 29H0Z" fill="url(#channel)"/>
+    <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960M0 263h155l29-29h174l29 29h185l29-29h175l29 29h155" fill="none" stroke="url(#light)" stroke-opacity=".52"/>
+    <use href="#track" fill="none" stroke="url(#light)" stroke-opacity=".25"/>
     <use class="pulse" href="#track" fill="none" stroke="url(#light)" stroke-width="2.5" stroke-dasharray="18 162" stroke-linecap="round"/>
 
     <g text-anchor="middle" font-family="system-ui, sans-serif">
@@ -108,11 +112,11 @@
       <g><use href="#tool-git"/><animateMotion dur="25s" begin="-22.5s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
     </g>
     <g class="stationary">
-      <use href="#tool-python" x="84" y="246"/>
-      <use href="#tool-duckdb" x="282" y="220"/>
-      <use href="#tool-pytorch" x="480" y="246"/>
-      <use href="#tool-docker" x="678" y="220"/>
-      <use href="#tool-git" x="876" y="246"/>
+      <use href="#tool-python" x="84" y="243"/>
+      <use href="#tool-duckdb" x="282" y="214"/>
+      <use href="#tool-pytorch" x="480" y="243"/>
+      <use href="#tool-docker" x="678" y="214"/>
+      <use href="#tool-git" x="876" y="243"/>
     </g>
   </g>
 </svg>

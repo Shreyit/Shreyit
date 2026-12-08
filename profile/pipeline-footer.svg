@@ -14,7 +14,7 @@
       <stop offset=".78" stop-color="#f5c2e7"/>
       <stop offset="1" stop-color="#f9e2af"/>
     </linearGradient>
-    <path id="track" d="M-105 67H234l42-42h224l44 44h182l44-44h295"/>
+    <path id="track" d="M-105 87H243l42-42h207l44 44h199l44-44h286"/>
 
     <g id="sudo" color="#a6e3a1">
       <rect x="-49" y="-13" width="98" height="26" rx="4" fill="#0e1915" stroke="currentColor"/>
@@ -45,8 +45,8 @@
   </defs>
   <g clip-path="url(#frame)">
     <path d="M0 67H234L276 25H500L544 69H726L770 25H960V64H787L743 108H528L484 64H294L252 106H0Z" fill="url(#channel)"/>
-    <use href="#track" stroke="url(#light)" opacity=".52" fill="none"/>
-    <path d="M0 106h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".52" fill="none"/>
+    <path d="M0 67H234l42-42h224l44 44h182l44-44h190M0 106h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".52" fill="none"/>
+    <use href="#track" stroke="url(#light)" opacity=".25" fill="none"/>
     <use class="pulse" href="#track" stroke="url(#light)" stroke-width="3" stroke-dasharray="28 132" fill="none"/>
 
     <g text-anchor="middle" font-family="monospace" font-size="14" font-weight="600">
@@ -57,10 +57,10 @@
         <g><use href="#python"/><animateMotion dur="28s" begin="-24s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
       </g>
       <g class="stationary">
-        <use href="#sudo" x="110" y="67"/>
-        <use href="#brew" x="382" y="25"/>
-        <use href="#git" x="635" y="69"/>
-        <use href="#python" x="843" y="25"/>
+        <use href="#sudo" x="110" y="87"/>
+        <use href="#brew" x="385" y="45"/>
+        <use href="#git" x="635" y="89"/>
+        <use href="#python" x="858" y="45"/>
       </g>
     </g>
   </g>

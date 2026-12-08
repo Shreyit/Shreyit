@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/stack-banner.svg" width="960" alt="Shreyit Sinha · AI / MLOps · Applied ML · LLM Evaluation · Data Pipelines" />
+  <img src="./profile/pipeline-banner.svg" width="960" alt="Shreyit Sinha · AI / MLOps · Applied ML · LLM Evaluation · Data Pipelines" />
 </p>
 
 <p align="center">
@@ -145,5 +145,5 @@
 </p>
 
 <p align="center">
-  <img src="./profile/footer-pipeline.svg" width="960" alt="Animated shell commands for sudo, Homebrew, Git, and Python" />
+  <img src="./profile/pipeline-footer.svg" width="960" alt="Animated shell commands for sudo, Homebrew, Git, and Python" />
 </p>
