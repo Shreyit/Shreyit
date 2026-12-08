@@ -133,7 +133,7 @@
 ## GitHub Trophies
 
 <p align="center">
-  <img src="./profile/trophies.svg" alt="GitHub trophies" />
+  <img src="https://raw.githubusercontent.com/Shreyit/Shreyit/trophy-output/trophies.svg" alt="GitHub trophies" />
 </p>
 
 ## Connect

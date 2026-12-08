@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: publish-trophies
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -23,12 +27,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
+      - name: Create trophy output directory
+        run: mkdir -p trophy-dist
+
       - name: Generate trophy card
         uses: soulteary/github-profile-trophy-action@v1.0.0
         with:
           options: >-
             username=${{ github.repository_owner }}&theme=gruvbox&title=-Repositories,-Stars&no-frame=true&column=6&margin-w=10&margin-h=10
-          path: profile/trophies.svg
+          path: trophy-dist/trophies.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Apply profile palette
@@ -45,19 +52,14 @@ jobs:
             -e 's/#301503/#122418/g' \
             -e 's/#151e1a/#122418/g' \
             -e 's/#e1e4e8/#395a43/g' \
-            profile/trophies.svg
+            trophy-dist/trophies.svg
 
-      - name: Commit trophy
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile/trophies.svg
-
-          git diff --cached --quiet && exit 0
-          git commit -m "chore: update github trophies"
-
-          for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && break
-            sleep $((RANDOM % 10 + 1))
-          done
+      - name: Publish trophies to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          build_dir: trophy-dist
+          target_branch: trophy-output
+          keep_history: true
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
