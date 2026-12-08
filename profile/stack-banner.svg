@@ -3,9 +3,13 @@
   <desc id="description">Applied ML, LLM Evaluation, and Data Pipelines. Python, DuckDB, PyTorch, Docker, and Git move along colorful circuit tracks.</desc>
   <defs>
     <clipPath id="frame"><rect width="960" height="282" rx="6"/></clipPath>
-    <linearGradient id="background" x2="100%" y2="100%">
+    <linearGradient id="background" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="960" y2="282">
       <stop stop-color="#080f0b"/>
-      <stop offset="1" stop-color="#111f16"/>
+      <stop offset=".20" stop-color="#111f16"/>
+      <stop offset=".40" stop-color="#143529"/>
+      <stop offset=".60" stop-color="#20434a"/>
+      <stop offset=".80" stop-color="#2b3d60"/>
+      <stop offset="1" stop-color="#483d62"/>
     </linearGradient>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
       <stop stop-color="#a6e3a1"/>
@@ -71,9 +75,9 @@
 
   <g clip-path="url(#frame)">
     <rect width="960" height="282" fill="url(#background)"/>
-    <path d="M0 222h143l32-32h190l35 35h159l35-35h188l32 32h146v60H0Z" fill="#143529" opacity=".56"/>
-    <path d="M0 260h160l30-30h159l30 30h200l30-30h156l30 30h165v22H0Z" fill="#20434a" opacity=".58"/>
-    <path d="M0 277h171l25-25h147l27 27h219l27-27h144l25 25h175v5H0Z" fill="#2b3d60" opacity=".6"/>
+    <path d="M0 222h143l32-32h190l35 35h159l35-35h188l32 32h146v60H0Z" fill="#143529" opacity=".38"/>
+    <path d="M0 260h160l30-30h159l30 30h200l30-30h156l30 30h165v22H0Z" fill="#20434a" opacity=".42"/>
+    <path d="M0 277h171l25-25h147l27 27h219l27-27h144l25 25h175v5H0Z" fill="#2b3d60" opacity=".48"/>
     <path d="M0 263h155l29-29h174l29 29h185l29-29h175l29 29h155" fill="none" stroke="url(#light)" stroke-opacity=".22"/>
     <use href="#track" fill="none" stroke="url(#light)" stroke-opacity=".68" stroke-width="1.5"/>
     <use class="pulse" href="#track" fill="none" stroke="url(#light)" stroke-width="2.5" stroke-dasharray="18 162" stroke-linecap="round"/>
