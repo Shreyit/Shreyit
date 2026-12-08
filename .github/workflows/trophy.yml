@@ -41,17 +41,17 @@ jobs:
       - name: Apply profile palette
         run: |
           sed -i \
-            -e 's/#282828/#101c14/g' \
-            -e 's/#ebdbb2/#d8f3db/g' \
-            -e 's/#98971a/#a9d7af/g' \
-            -e 's/#689d6a/#5c9b6b/g' \
-            -e 's/#fabd26/#8fd392/g' \
-            -e 's/#83a598/#7fb58a/g' \
-            -e 's/#d65d0e/#5b9469/g' \
-            -e 's/#928374/#4a7056/g' \
-            -e 's/#301503/#122418/g' \
-            -e 's/#151e1a/#122418/g' \
-            -e 's/#e1e4e8/#395a43/g' \
+            -e 's/#282828/#1e1e2e/g' \
+            -e 's/#ebdbb2/#cdd6f4/g' \
+            -e 's/#98971a/#94e2d5/g' \
+            -e 's/#689d6a/#6ea87f/g' \
+            -e 's/#fabd26/#f5c2e7/g' \
+            -e 's/#83a598/#a6e3a1/g' \
+            -e 's/#d65d0e/#f9e2af/g' \
+            -e 's/#928374/#89b4fa/g' \
+            -e 's/#301503/#1e1e2e/g' \
+            -e 's/#151e1a/#1e1e2e/g' \
+            -e 's/#e1e4e8/#45475a/g' \
             trophy-dist/trophies.svg
 
       - name: Publish trophies to the output branch

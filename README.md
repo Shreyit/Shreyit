@@ -108,7 +108,7 @@
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=Shreyit&amp;hide_border=true&amp;background=101C14&amp;stroke=395A43&amp;ring=8FD392&amp;fire=C9FFC8&amp;currStreakLabel=A9E3AB&amp;currStreakNum=EDF8EE&amp;sideLabels=B7CDB9&amp;sideNums=EDF8EE&amp;dates=A6C2AC"
+    src="https://streak-stats.demolab.com/?user=Shreyit&amp;hide_border=true&amp;background=1E1E2E&amp;stroke=45475A&amp;ring=F5C2E7&amp;fire=F9E2AF&amp;currStreakLabel=F5C2E7&amp;currStreakNum=F9E2AF&amp;sideLabels=94E2D5&amp;sideNums=89B4FA&amp;dates=BAC2DE"
     alt="GitHub contribution streak showing total contributions, current streak, and longest streak"
   />
 </p>
