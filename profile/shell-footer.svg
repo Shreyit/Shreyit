@@ -1,12 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116" aria-hidden="true">
   <defs>
     <clipPath id="frame"><rect width="960" height="116" rx="6"/></clipPath>
-    <linearGradient id="background" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="960" y2="116">
-      <stop stop-color="#080f0b"/>
-      <stop offset=".35" stop-color="#111f16"/>
-      <stop offset=".70" stop-color="#20434a"/>
-      <stop offset="1" stop-color="#483d62"/>
-    </linearGradient>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
       <stop stop-color="#a6e3a1"/>
       <stop offset=".28" stop-color="#94e2d5"/>
@@ -44,7 +38,7 @@
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="960" height="116" fill="url(#background)"/>
+    <rect width="960" height="116" fill="#080808"/>
     <path d="M0 67h234l42-42h224l44 44h182l44-44h190v91H0Z" fill="#143529" opacity=".58"/>
     <path d="M0 87h243l42-42h206l45 45h198l44-44h182v70H0Z" fill="#20434a" opacity=".64"/>
     <path d="M0 106h252l42-42h190l44 44h215l44-44h173v52H0Z" fill="#2b3d60" opacity=".72"/>
