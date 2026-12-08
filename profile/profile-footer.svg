@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="94" viewBox="0 0 960 94" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116" aria-hidden="true">
   <defs>
-    <clipPath id="frame"><rect width="960" height="94" rx="6"/></clipPath>
+    <clipPath id="frame"><rect width="960" height="116" rx="6"/></clipPath>
+    <linearGradient id="background" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="960" y2="116">
+      <stop stop-color="#080f0b"/>
+      <stop offset=".35" stop-color="#111f16"/>
+      <stop offset=".70" stop-color="#20434a"/>
+      <stop offset="1" stop-color="#483d62"/>
+    </linearGradient>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
       <stop stop-color="#a6e3a1"/>
       <stop offset=".28" stop-color="#94e2d5"/>
@@ -8,19 +14,58 @@
       <stop offset=".78" stop-color="#f5c2e7"/>
       <stop offset="1" stop-color="#f9e2af"/>
     </linearGradient>
+    <path id="track" d="M-105 67H234l42-42h224l44 44h182l44-44h295"/>
+
+    <g id="sudo" color="#a6e3a1">
+      <rect x="-44" y="-11" width="88" height="22" rx="4" fill="#0e1915" stroke="currentColor"/>
+      <text y="4" fill="currentColor">$ sudo -v</text>
+    </g>
+    <g id="brew" color="#f9e2af">
+      <rect x="-84" y="-11" width="168" height="22" rx="4" fill="#211b15" stroke="currentColor"/>
+      <text y="4" fill="currentColor">$ brew install duckdb</text>
+    </g>
+    <g id="git" color="#f5c2e7">
+      <rect x="-76" y="-11" width="152" height="22" rx="4" fill="#211823" stroke="currentColor"/>
+      <text y="4" fill="currentColor">$ git log --oneline</text>
+    </g>
+    <g id="python" color="#89b4fa">
+      <rect x="-88" y="-11" width="176" height="22" rx="4" fill="#141d2b" stroke="currentColor"/>
+      <text y="4" fill="currentColor">$ python -m venv .venv</text>
+    </g>
     <style>
       .pulse { animation: travel 15s linear infinite; }
+      .stationary { display: none; }
       @keyframes travel { to { stroke-dashoffset: -960; } }
-      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; }
+        .moving { display: none; }
+        .stationary { display: inline; }
+      }
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <path d="M0 0h960v94H0z" fill="#080f0b"/>
-    <path d="M0 45h234l42-42h224l44 44h182l44-44h190v91H0Z" fill="#143529"/>
-    <path d="M0 65h243l42-42h206l45 45h198l44-44h182v70H0Z" fill="#20434a"/>
-    <path d="M0 84h252l42-42h190l44 44h215l44-44h173v52H0Z" fill="#2b3d60"/>
-    <path d="M538 94h223l44-44h155v44Z" fill="#483d62"/>
-    <path d="M0 45h234l42-42h224l44 44h182l44-44h190M0 84h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".52" fill="none"/>
-    <path class="pulse" d="M0 45h234l42-42h224l44 44h182l44-44h190" stroke="url(#light)" stroke-width="3" stroke-dasharray="28 132" fill="none"/>
+    <rect width="960" height="116" fill="url(#background)"/>
+    <path d="M0 67h234l42-42h224l44 44h182l44-44h190v91H0Z" fill="#143529" opacity=".58"/>
+    <path d="M0 87h243l42-42h206l45 45h198l44-44h182v70H0Z" fill="#20434a" opacity=".64"/>
+    <path d="M0 106h252l42-42h190l44 44h215l44-44h173v52H0Z" fill="#2b3d60" opacity=".72"/>
+    <path d="M538 116h223l44-44h155v44Z" fill="#483d62" opacity=".8"/>
+    <use href="#track" stroke="url(#light)" opacity=".52" fill="none"/>
+    <path d="M0 106h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".32" fill="none"/>
+    <use class="pulse" href="#track" stroke="url(#light)" stroke-width="3" stroke-dasharray="28 132" fill="none"/>
+
+    <g text-anchor="middle" font-family="monospace" font-size="12" font-weight="600">
+      <g class="moving">
+        <g><use href="#sudo"/><animateMotion dur="28s" begin="-3s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#brew"/><animateMotion dur="28s" begin="-10s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#git"/><animateMotion dur="28s" begin="-17s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#python"/><animateMotion dur="28s" begin="-24s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+      </g>
+      <g class="stationary">
+        <use href="#sudo" x="110" y="67"/>
+        <use href="#brew" x="382" y="25"/>
+        <use href="#git" x="635" y="69"/>
+        <use href="#python" x="843" y="25"/>
+      </g>
+    </g>
   </g>
 </svg>
