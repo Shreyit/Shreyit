@@ -17,20 +17,20 @@
     <path id="track" d="M-105 67H234l42-42h224l44 44h182l44-44h295"/>
 
     <g id="sudo" color="#a6e3a1">
-      <rect x="-44" y="-11" width="88" height="22" rx="4" fill="#0e1915" stroke="currentColor"/>
-      <text y="4" fill="currentColor">$ sudo -v</text>
+      <rect x="-49" y="-13" width="98" height="26" rx="4" fill="#0e1915" stroke="currentColor"/>
+      <text y="5" fill="currentColor">$ sudo -v</text>
     </g>
     <g id="brew" color="#f9e2af">
-      <rect x="-84" y="-11" width="168" height="22" rx="4" fill="#211b15" stroke="currentColor"/>
-      <text y="4" fill="currentColor">$ brew install duckdb</text>
+      <rect x="-97" y="-13" width="194" height="26" rx="4" fill="#211b15" stroke="currentColor"/>
+      <text y="5" fill="currentColor">$ brew install duckdb</text>
     </g>
     <g id="git" color="#f5c2e7">
-      <rect x="-76" y="-11" width="152" height="22" rx="4" fill="#211823" stroke="currentColor"/>
-      <text y="4" fill="currentColor">$ git log --oneline</text>
+      <rect x="-89" y="-13" width="178" height="26" rx="4" fill="#211823" stroke="currentColor"/>
+      <text y="5" fill="currentColor">$ git log --oneline</text>
     </g>
     <g id="python" color="#89b4fa">
-      <rect x="-88" y="-11" width="176" height="22" rx="4" fill="#141d2b" stroke="currentColor"/>
-      <text y="4" fill="currentColor">$ python -m venv .venv</text>
+      <rect x="-99" y="-13" width="198" height="26" rx="4" fill="#141d2b" stroke="currentColor"/>
+      <text y="5" fill="currentColor">$ python -m venv .venv</text>
     </g>
     <style>
       .pulse { animation: travel 15s linear infinite; }
@@ -53,7 +53,7 @@
     <path d="M0 106h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".32" fill="none"/>
     <use class="pulse" href="#track" stroke="url(#light)" stroke-width="3" stroke-dasharray="28 132" fill="none"/>
 
-    <g text-anchor="middle" font-family="monospace" font-size="12" font-weight="600">
+    <g text-anchor="middle" font-family="monospace" font-size="14" font-weight="600">
       <g class="moving">
         <g><use href="#sudo"/><animateMotion dur="28s" begin="-3s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
         <g><use href="#brew"/><animateMotion dur="28s" begin="-10s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
