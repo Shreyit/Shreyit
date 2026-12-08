@@ -20,10 +20,10 @@
       <stop offset="1" stop-color="#060c0a" stop-opacity=".82"/>
     </linearGradient>
     <linearGradient id="channel" gradientUnits="userSpaceOnUse" x1="0" x2="960">
-      <stop stop-color="#245a43"/>
-      <stop offset=".34" stop-color="#276674"/>
-      <stop offset=".68" stop-color="#3c558b"/>
-      <stop offset="1" stop-color="#724f83"/>
+      <stop stop-color="#101f1c"/>
+      <stop offset=".34" stop-color="#122b31"/>
+      <stop offset=".68" stop-color="#1a2943"/>
+      <stop offset="1" stop-color="#2d2238"/>
     </linearGradient>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
       <stop stop-color="#a6e3a1"/>
@@ -94,7 +94,7 @@
       <rect width="960" height="282" filter="url(#grain)" opacity=".10"/>
     </g>
     <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960V263H805l-29-29H601l-29 29H387l-29-29H184l-29 29H0Z" fill="url(#channel)"/>
-    <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960M0 263h155l29-29h174l29 29h185l29-29h175l29 29h155" fill="none" stroke="url(#light)" stroke-opacity=".52"/>
+    <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960M0 263h155l29-29h174l29 29h185l29-29h175l29 29h155" fill="none" stroke="url(#light)" stroke-opacity=".84" stroke-width="1.5" stroke-linejoin="round"/>
     <use href="#track" fill="none" stroke="url(#light)" stroke-opacity=".25"/>
     <use class="pulse" href="#track" fill="none" stroke="url(#light)" stroke-width="2.5" stroke-dasharray="18 162" stroke-linecap="round"/>
 
