@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
+  <title id="title">Bachelor’s BLITZ</title>
+  <desc id="desc">Live sports auction and rosters. View repository.</desc>
+  <rect x="1" y="1" width="290" height="130" rx="12" fill="#172218" stroke="#53684b"/>
+  <rect x="19" y="17" width="38" height="35" rx="8" fill="#263727" stroke="#e7d280" stroke-opacity=".5"/>
+  <g transform="translate(20 18) scale(.68)" fill="none" stroke="#e7d280" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 8 15 27h11l-3 13 15-19H27l2-13Z"/>
+  </g>
+  <text x="68" y="41" fill="#f5efda" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Bachelor’s BLITZ</text>
+  <text x="19" y="77" fill="#c6d4b8" font-family="system-ui, sans-serif" font-size="15">Live sports auction and rosters</text>
+  <path d="M19 91h254" stroke="#3e503c"/>
+  <text x="19" y="114" fill="#e7d280" font-family="monospace" font-size="13" font-weight="600">View repository</text>
+  <path d="M263 113l9-9m-7 0h7v7" fill="none" stroke="#e7d280" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

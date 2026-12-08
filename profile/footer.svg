@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" aria-hidden="true">
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="130" rx="14"/></clipPath>
+    <linearGradient id="flow">
+      <stop stop-color="#71a469"/><stop offset=".35" stop-color="#a9c77d"/><stop offset=".68" stop-color="#e7d280"/><stop offset="1" stop-color="#d8955c"/>
+    </linearGradient>
+    <style>
+      .current { animation: travel 15s linear infinite; }
+      .return { animation: travel 20s linear infinite reverse; }
+      @keyframes travel { to { stroke-dashoffset: -960; } }
+      @media (prefers-reduced-motion: reduce) { .current, .return { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#121b15" d="M0 0h960v132H0z"/>
+    <path d="M0 77C143 121 215 30 365 59S551 124 699 69 860 29 960 48V132H0Z" fill="#203d2b"/>
+    <path d="M0 95C144 130 222 53 373 79S555 143 706 89 868 47 960 62V132H0Z" fill="#344b29"/>
+    <path d="M0 112C151 143 234 72 380 95S564 156 718 106 877 65 960 77V132H0Z" fill="#565837"/>
+    <path d="M0 129C168 153 246 94 388 111S564 173 725 122 877 83 960 92V132H0Z" fill="#6a5336"/>
+    <g fill="none" stroke="url(#flow)">
+      <path opacity=".65" d="M0 77C143 121 215 30 365 59S551 124 699 69 860 29 960 48"/>
+      <path opacity=".55" d="M0 95C144 130 222 53 373 79S555 143 706 89 868 47 960 62"/>
+      <path opacity=".5" d="M0 112C151 143 234 72 380 95S564 156 718 106 877 65 960 77"/>
+      <path class="current" stroke-width="3" stroke-linecap="round" stroke-dasharray="36 204" d="M0 77C143 121 215 30 365 59S551 124 699 69 860 29 960 48"/>
+      <path class="return" stroke-width="2" stroke-linecap="round" stroke-dasharray="16 144" d="M0 112C151 143 234 72 380 95S564 156 718 106 877 65 960 77"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="130" rx="14" fill="none" stroke="#53684b"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" aria-labelledby="title desc">
+  <title id="title">Shreyit Sinha · AI and MLOps</title>
+  <desc id="desc">A tiled terminal with a model pipeline command above flowing layers of forest green, lime, gold, and amber.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#151e17"/><stop offset="1" stop-color="#0d1410"/>
+    </linearGradient>
+    <linearGradient id="flow">
+      <stop stop-color="#71a469"/><stop offset=".35" stop-color="#a9c77d"/><stop offset=".68" stop-color="#e7d280"/><stop offset="1" stop-color="#d8955c"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#c3d5a4" opacity=".15"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="326" rx="15"/></clipPath>
+    <style>
+      .trace { animation: travel 13s linear infinite; }
+      .trace-alt { animation: travel 17s linear infinite reverse; }
+      .cursor { animation: blink 1.5s step-end infinite; }
+      @keyframes travel { to { stroke-dashoffset: -960; } }
+      @keyframes blink { 50% { opacity: .2; } }
+      @media (prefers-reduced-motion: reduce) { .trace, .trace-alt, .cursor { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h960v328H0z"/>
+    <path fill="url(#dots)" d="M0 46h960v282H0z"/>
+    <rect width="960" height="46" fill="#1a261d"/>
+    <path d="M0 46h960" stroke="#3b5039"/>
+    <g font-family="monospace" font-size="13">
+      <circle cx="27" cy="23" r="4" fill="#d8955c"/><circle cx="43" cy="23" r="4" fill="#e7d280"/><circle cx="59" cy="23" r="4" fill="#71a469"/>
+      <text x="77" y="28" fill="#c0cbad">shreyit@github:~</text>
+      <text x="931" y="28" fill="#a9c77d" text-anchor="end">AI / MLOps</text>
+    </g>
+    <path d="M0 268C122 304 212 211 337 246S505 324 657 262 832 189 960 222V328H0Z" fill="#203d2b"/>
+    <path d="M0 287C142 322 195 236 337 270S518 337 667 280 843 221 960 244V328H0Z" fill="#344b29"/>
+    <path d="M0 308C128 332 224 264 348 291S516 349 681 300 835 261 960 261V328H0Z" fill="#565837"/>
+    <path d="M0 324C149 340 242 286 372 308S557 358 694 321 855 284 960 280V328H0Z" fill="#6a5336"/>
+    <g fill="none" stroke="url(#flow)">
+      <path d="M0 268C122 304 212 211 337 246S505 324 657 262 832 189 960 222" opacity=".65"/>
+      <path d="M0 287C142 322 195 236 337 270S518 337 667 280 843 221 960 244" opacity=".55"/>
+      <path d="M0 308C128 332 224 264 348 291S516 349 681 300 835 261 960 261" opacity=".5"/>
+      <path class="trace" d="M0 268C122 304 212 211 337 246S505 324 657 262 832 189 960 222" stroke-width="3" stroke-linecap="round" stroke-dasharray="42 198"/>
+      <path class="trace-alt" d="M0 308C128 332 224 264 348 291S516 349 681 300 835 261 960 261" stroke-width="2" stroke-linecap="round" stroke-dasharray="12 148"/>
+    </g>
+    <text x="43" y="139" font-family="system-ui, sans-serif" font-size="61" font-weight="700" letter-spacing="-2" fill="#f5efda">Shreyit Sinha</text>
+    <g font-family="monospace" font-size="19">
+      <text x="46" y="177" fill="#b9d68a">RAG pipelines · LLM evaluation</text>
+      <text x="46" y="205" fill="#e7d280">Render automation · Geospatial ML</text>
+    </g>
+    <g transform="translate(565 77)" font-family="monospace" font-size="14">
+      <rect width="351" height="136" rx="10" fill="#101912" stroke="#4b6247"/>
+      <path d="M0 33h351" stroke="#354635"/>
+      <path d="M15 13h10v9H15zm12 0h10v9H27z" fill="none" stroke="#a9c77d"/>
+      <text x="47" y="22" fill="#c0cbad">pipeline.py</text>
+      <text x="16" y="61" fill="#e7d280">data <tspan fill="#9fb397">=</tspan> ingest(source)</text>
+      <text x="16" y="86" fill="#b9d68a">model <tspan fill="#9fb397">=</tspan> train(data)</text>
+      <text x="16" y="111" fill="#f0ddd0">deploy(model) <tspan fill="#a9c77d">if</tspan> evaluate(model)</text>
+      <rect class="cursor" x="285" y="100" width="8" height="13" rx="1" fill="#e7d280"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="326" rx="15" fill="none" stroke="#53684b"/>
+</svg>

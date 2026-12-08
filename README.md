@@ -1,152 +1,40 @@
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:174713,100:71A469&height=220&section=header&text=Shreyit%20Sinha&fontSize=52&fontColor=E6EDF3&animation=fadeIn&fontAlignY=42&desc=AI%20%2F%20MLOps&descAlignY=64&descSize=17&descColor=71A469"
-    alt="Shreyit Sinha"
-    width="100%"
-  />
+  <img src="./profile/header.svg" width="960" alt="Shreyit Sinha · AI and MLOps · RAG pipelines, LLM evaluation, render automation, and geospatial ML" />
 </p>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=71A469&center=true&vCenter=true&width=650&lines=AI+%2F+MLOps;RAG+Pipelines+%2B+LLM+Evaluation;Automated+Video+%26+Animation+Systems;Data+%2B+Geo+%2B+Field+Research"
-    alt="Typing SVG"
-  />
+  <a href="#selected-projects">Projects</a> ·
+  <a href="#technologies">Technologies</a> ·
+  <a href="#ml-workflow">ML Workflow</a> ·
+  <a href="#connect">Connect</a>
 </p>
+
+## Selected Projects
 
 <p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=Shreyit&label=Profile%20Views&color=71A469&style=for-the-badge"
-    alt="Profile views"
-  />
-  <img
-    src="https://img.shields.io/badge/Status-Shipping%20Fast-71A469?style=for-the-badge"
-    alt="Status"
-  />
+  <a href="https://github.com/Shreyit/chromolaena-invasion-frontier"><img src="./profile/project-maxent.svg" width="260" alt="View Habitat Suitability research · Geospatial ML with MaxEnt" /></a>
+  <a href="https://github.com/Shreyit/blitz_landing"><img src="./profile/project-blitz.svg" width="260" alt="View Bachelor’s BLITZ repository · Live sports auction and rosters" /></a>
+  <a href="https://sankhya-timeline.vercel.app/"><img src="./profile/project-sankhya.svg" width="260" alt="Open Sankhya Timeline · Festival site and recap archive" /></a>
 </p>
 
----
-
-<table align="center"><tr><td>
-<pre>
-╭─ guest@shreyit ──────────────────────────────────────────────╮
-│ $ whoami                                                     │
-│ > Shreyit Sinha  --  AI / MLOps                              │
-├──────────────────────────────────────────────────────────────┤
-│ $ cat currently.txt                                          │
-│ > building RAG pipelines + LLM evaluation harnesses          │
-│ > automating video &amp; animation render pipelines              │
-│ > mapping data across geo + field research                   │
-├──────────────────────────────────────────────────────────────┤
-│ $ ./deploy.sh --target=production                            │
-│ > [========================================] 100%  shipped   │
-╰──────────────────────────────────────────────────────────────╯
-</pre>
-</td></tr></table>
-
----
-
-### <img src="https://api.iconify.design/mdi/toolbox.svg?color=%2371A469&height=22" align="middle" alt="" /> Tech Arsenal
+## ML Workflow
 
 <p align="center">
-  <b>Languages</b><br/>
-
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="./profile/pipeline.svg" width="960" alt="ML workflow from data ingestion and code to training or retrieval, evaluation, and deployment" />
 </p>
 
-<p align="center">
-  <b>Data & ML</b><br/>
+I build retrieval and LLM evaluation pipelines, automate video and animation rendering, and use geospatial data in field research.
 
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-0E7C7B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SHAP-FF6F00?style=for-the-badge" />
-</p>
+## Technologies
 
-<p align="center">
-  <b>GenAI / LLM</b><br/>
+- **Languages** · Python, R, C++, SQL, TypeScript, Bash
+- **Machine learning** · Pandas, NumPy, scikit-learn, XGBoost, LightGBM, SHAP
+- **LLM systems** · RAG, LangChain, LLM evaluation, vector databases
+- **Backend and infrastructure** · Flask, FastAPI, PostgreSQL, MongoDB, Redis, AWS, Docker, Kubernetes, Linux, Git, CI/CD
+- **Geospatial and visualization** · QGIS, ArcGIS, spatial analysis, Matplotlib, Tableau, Power BI
+- **Research and automation** · n8n, web scraping, survey design, field research, VOSviewer, ATLAS.ti
 
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLM%20Evaluation-00CED1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vector%20DBs-6A5ACD?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <b>Backend & Data Stores</b><br/>
-
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-</p>
-
-<p align="center">
-  <b>Infra & DevOps</b><br/>
-
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
-<p align="center">
-  <b>Visualization & GIS</b><br/>
-
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
-  <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Spatial%20Analysis-3CB371?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <b>Research & Automation</b><br/>
-
-  <img src="https://img.shields.io/badge/Web%20Scraping-4B0082?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Workflow%20Automation-708090?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Survey%20Design-20B2AA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Field%20Research-6B8E23?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/VOSviewer-483D8B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ATLAS.ti-B22222?style=for-the-badge" />
-</p>
-
----
-
-### <img src="https://api.iconify.design/mdi/chart-bar.svg?color=%2371A469&height=22" align="middle" alt="" /> GitHub Stats
-
-<p align="center">
-  <img
-    height="165"
-    src="./profile/stats.svg"
-    alt="GitHub Stats"
-  />
-  <img
-    height="165"
-    src="./profile/top-langs.svg"
-    alt="Top Languages"
-  />
-  <img
-    height="165"
-    src="https://streak-stats.demolab.com/?user=Shreyit&theme=tokyonight&hide_border=true&background=0D1117&ring=71A469&fire=71A469&currStreakLabel=71A469&sideLabels=E6EDF3&sideNums=E6EDF3&dates=6e7681"
-    alt="GitHub Streak"
-  />
-</p>
-
----
-
-### <img src="https://api.iconify.design/mdi/chart-timeline-variant.svg?color=%2371A469&height=22" align="middle" alt="" /> Contribution Graph
+## GitHub Activity
 
 <p align="center">
   <picture>
@@ -165,60 +53,30 @@
   </picture>
 </p>
 
----
+<details>
+  <summary>Contribution streak</summary>
+  <p align="center">
+    <img
+      src="https://streak-stats.demolab.com/?user=Shreyit&amp;theme=gruvbox&amp;hide_border=true&amp;background=141D16&amp;ring=71A469&amp;fire=E7D280&amp;currStreakLabel=E7D280&amp;sideLabels=F5EFDA&amp;sideNums=F5EFDA&amp;dates=C6D4B8"
+      alt="GitHub contribution streak"
+    />
+  </p>
+</details>
 
-### <img src="https://api.iconify.design/mdi/trophy.svg?color=%2371A469&height=22" align="middle" alt="" /> GitHub Trophies
+## GitHub Trophies
 
 <p align="center">
-  <img
-    src="./profile/trophy.svg"
-    alt="GitHub Trophies"
-  />
+  <img src="./profile/trophy.svg" alt="GitHub trophies" />
 </p>
 
----
-
-### <img src="https://api.iconify.design/mdi/web.svg?color=%2371A469&height=22" align="middle" alt="" /> Connect
+## Connect
 
 <p align="center">
-  <a href="mailto:sinhashreyit@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
-
-  <a href="https://linkedin.com/in/shreyit-sinha">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-
-  <a href="https://x.com/sinhashreyit">
-    <img
-      src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"
-      alt="Twitter"
-    />
-  </a>
+  <a href="mailto:sinhashreyit@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/shreyit-sinha">LinkedIn</a> ·
+  <a href="https://x.com/sinhashreyit">X</a>
 </p>
 
 <p align="center">
-  <sub>
-    Brewed with
-    <img
-      src="https://api.iconify.design/mdi/coffee.svg?color=%2371A469&height=14"
-      align="middle"
-      alt=""
-    />,
-    RAG pipelines.
-  </sub>
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3b30,100:0D1117&height=100&section=footer"
-    alt=""
-    width="100%"
-  />
+  <img src="./profile/footer.svg" width="960" alt="" />
 </p>

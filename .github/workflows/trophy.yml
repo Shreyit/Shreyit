@@ -27,7 +27,7 @@ jobs:
         uses: soulteary/github-profile-trophy-action@v1.0.0
         with:
           options: >-
-            username=${{ github.repository_owner }}&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10
+            username=${{ github.repository_owner }}&theme=gruvbox&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&no-frame=true&column=5&margin-w=10&margin-h=10
           path: profile/trophy.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
