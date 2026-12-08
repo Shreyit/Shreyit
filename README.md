@@ -34,7 +34,6 @@
   <img src="https://img.shields.io/badge/TypeScript-203E2A?style=for-the-badge&amp;logo=typescript&amp;logoColor=C9FFC8" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Bash-203E2A?style=for-the-badge&amp;logo=gnubash&amp;logoColor=C9FFC8" alt="Bash" />
   <img src="https://img.shields.io/badge/Java-203E2A?style=for-the-badge&amp;logo=openjdk&amp;logoColor=C9FFC8" alt="Java" />
-  <img src="https://img.shields.io/badge/Kotlin-203E2A?style=for-the-badge&amp;logo=kotlin&amp;logoColor=C9FFC8" alt="Kotlin" />
 </p>
 
 <p align="center">
@@ -49,6 +48,7 @@
   <img src="https://img.shields.io/badge/PyTorch-244631?style=for-the-badge&amp;logo=pytorch&amp;logoColor=C9FFC8" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-244631?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=C9FFC8" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/Apache%20Spark-244631?style=for-the-badge&amp;logo=apachespark&amp;logoColor=C9FFC8" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/DuckDB-244631?style=for-the-badge&amp;logo=duckdb&amp;logoColor=C9FFC8" alt="DuckDB" />
 </p>
 
 <p align="center">
@@ -69,8 +69,6 @@
   <img src="https://img.shields.io/badge/MongoDB-203E2A?style=for-the-badge&amp;logo=mongodb&amp;logoColor=C9FFC8" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-203E2A?style=for-the-badge&amp;logo=redis&amp;logoColor=C9FFC8" alt="Redis" />
   <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-203E2A?style=for-the-badge" alt="Microsoft SQL Server" />
-  <img src="https://img.shields.io/badge/Elasticsearch-203E2A?style=for-the-badge&amp;logo=elasticsearch&amp;logoColor=C9FFC8" alt="Elasticsearch" />
-  <img src="https://img.shields.io/badge/Postman-203E2A?style=for-the-badge&amp;logo=postman&amp;logoColor=C9FFC8" alt="Postman" />
 </p>
 
 <p align="center">
@@ -78,17 +76,9 @@
 
   <img src="https://img.shields.io/badge/AWS-244631?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=C9FFC8" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-244631?style=for-the-badge&amp;logo=docker&amp;logoColor=C9FFC8" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-244631?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=C9FFC8" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Linux-244631?style=for-the-badge&amp;logo=linux&amp;logoColor=C9FFC8" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-244631?style=for-the-badge&amp;logo=git&amp;logoColor=C9FFC8" alt="Git" />
   <img src="https://img.shields.io/badge/CI%2FCD-244631?style=for-the-badge&amp;logo=githubactions&amp;logoColor=C9FFC8" alt="CI/CD" />
-  <img src="https://img.shields.io/badge/Terraform-244631?style=for-the-badge&amp;logo=terraform&amp;logoColor=C9FFC8" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Apache%20Kafka-244631?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=C9FFC8" alt="Apache Kafka" />
-  <img src="https://img.shields.io/badge/Apache%20Airflow-244631?style=for-the-badge&amp;logo=apacheairflow&amp;logoColor=C9FFC8" alt="Apache Airflow" />
-  <img src="https://img.shields.io/badge/RabbitMQ-244631?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=C9FFC8" alt="RabbitMQ" />
-  <img src="https://img.shields.io/badge/Grafana-244631?style=for-the-badge&amp;logo=grafana&amp;logoColor=C9FFC8" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Prometheus-244631?style=for-the-badge&amp;logo=prometheus&amp;logoColor=C9FFC8" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/NGINX-244631?style=for-the-badge&amp;logo=nginx&amp;logoColor=C9FFC8" alt="NGINX" />
 </p>
 
 <p align="center">
