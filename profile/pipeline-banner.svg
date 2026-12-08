@@ -19,12 +19,22 @@
       <stop offset=".55" stop-color="#060c0a" stop-opacity=".62"/>
       <stop offset="1" stop-color="#060c0a" stop-opacity=".82"/>
     </linearGradient>
-    <linearGradient id="channel" gradientUnits="userSpaceOnUse" x1="0" x2="960">
-      <stop stop-color="#101f1c"/>
-      <stop offset=".34" stop-color="#122b31"/>
-      <stop offset=".68" stop-color="#1a2943"/>
-      <stop offset="1" stop-color="#2d2238"/>
+    <path id="channel-shape" d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960V263H805l-29-29H601l-29 29H387l-29-29H184l-29 29H0Z"/>
+    <linearGradient id="channel" gradientUnits="userSpaceOnUse" x1="0" y1="190" x2="960" y2="270">
+      <stop stop-color="#0d1e1a"/>
+      <stop offset=".33" stop-color="#142e30"/>
+      <stop offset=".69" stop-color="#1a2942"/>
+      <stop offset="1" stop-color="#2b2036"/>
     </linearGradient>
+    <linearGradient id="channel-depth" x2="0" y2="100%">
+      <stop stop-color="#cdd6f4" stop-opacity=".08"/>
+      <stop offset=".38" stop-color="#11111b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#11111b" stop-opacity=".28"/>
+    </linearGradient>
+    <pattern id="channel-texture" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M-2 2 2-2M0 8 8 0m-2 10 4-4" stroke="#cdd6f4" stroke-width=".65" stroke-opacity=".11"/>
+      <circle cx="2" cy="3" r=".4" fill="#edf8ee" fill-opacity=".14"/>
+    </pattern>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" x2="960">
       <stop stop-color="#a6e3a1"/>
       <stop offset=".28" stop-color="#94e2d5"/>
@@ -93,7 +103,9 @@
       <rect y="177" width="960" height="105" fill="url(#track-shade)"/>
       <rect width="960" height="282" filter="url(#grain)" opacity=".10"/>
     </g>
-    <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960V263H805l-29-29H601l-29 29H387l-29-29H184l-29 29H0Z" fill="url(#channel)"/>
+    <use href="#channel-shape" fill="url(#channel)"/>
+    <use href="#channel-shape" fill="url(#channel-depth)"/>
+    <use href="#channel-shape" fill="url(#channel-texture)"/>
     <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960M0 263h155l29-29h174l29 29h185l29-29h175l29 29h155" fill="none" stroke="url(#light)" stroke-opacity=".84" stroke-width="1.5" stroke-linejoin="round"/>
     <use href="#track" fill="none" stroke="url(#light)" stroke-opacity=".25"/>
     <use class="pulse" href="#track" fill="none" stroke="url(#light)" stroke-width="2.5" stroke-dasharray="18 162" stroke-linecap="round"/>
