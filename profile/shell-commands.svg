@@ -38,10 +38,6 @@
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <path d="M0 67h234l42-42h224l44 44h182l44-44h190v91H0Z" fill="#143529"/>
-    <path d="M0 87h243l42-42h206l45 45h198l44-44h182v70H0Z" fill="#20434a"/>
-    <path d="M0 106h252l42-42h190l44 44h215l44-44h173v52H0Z" fill="#2b3d60"/>
-    <path d="M538 116h223l44-44h155v44Z" fill="#483d62"/>
     <use href="#track" stroke="url(#light)" opacity=".52" fill="none"/>
     <path d="M0 106h252l42-42h190l44 44h215l44-44h173" stroke="url(#light)" opacity=".52" fill="none"/>
     <use class="pulse" href="#track" stroke="url(#light)" stroke-width="3" stroke-dasharray="28 132" fill="none"/>
