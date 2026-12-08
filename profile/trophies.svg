@@ -1,10 +1,12 @@
-<svg
+
+    <svg
       width="710"
       height="110"
       viewBox="0 0 710 110"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
+      
         <svg
           x="0"
           y="0"
@@ -25,7 +27,7 @@
             stroke-opacity="0"
             fill-opacity="1"
           />
-
+          
   <svg xmlns="http://www.w3.org/2000/svg" width="90pt" height="90pt" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
 <metadata>
 Created by potrace 1.15, written by Peter Selinger 2001-2017
@@ -49,46 +51,46 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
 </g>
 </svg>
   <svg x="68" y="35" width="65" height="65" viewBox="0 0 30 30" fill="#7fb58a" xmlns="http://www.w3.org/2000/svg">
-
+      
     <path d="M7 10h2v4H7v-4z"/>
     <path d="M10 11c0 .552-.895 1-2 1s-2-.448-2-1 .895-1 2-1 2 .448 2 1z"/>
     <path fill-rule="evenodd" d="M12.5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm-6-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0z"/>
     <path d="M3 1h10c-.495 3.467-.5 10-5 10S3.495 4.467 3 1zm0 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1H3zm2-1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1H5z"/>
     <circle cx="8" cy="6" r="4" fill="#d8f3db" />
     <text x="6" y="8" font-family="Courier, Monospace" font-size="7" fill="#122418">A</text>
-
+  
     </svg>
   <defs>
     <linearGradient id="AA" gradientTransform="rotate(45)">
-
+    
     <stop offset="0%" stop-color="#7fb58a"/>
     <stop offset="70%" stop-color="#7fb58a"/>
     <stop offset="100%" stop-color="#7fb58a"/>
-
+    
     </linearGradient>
   </defs>
   <svg x="28" y="20" width="100" height="100" viewBox="0 0 30 30" fill="url(#AA)" xmlns="http://www.w3.org/2000/svg">
-
+    
     <path d="M7 10h2v4H7v-4z"/>
     <path d="M10 11c0 .552-.895 1-2 1s-2-.448-2-1 .895-1 2-1 2 .448 2 1z"/>
     <path fill-rule="evenodd" d="M12.5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm-6-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0z"/>
     <path d="M3 1h10c-.495 3.467-.5 10-5 10S3.495 4.467 3 1zm0 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1H3zm2-1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1H5z"/>
     <circle cx="8" cy="6" r="4" fill="#d8f3db" />
     <text x="6" y="8" font-family="Courier, Monospace" font-size="7" fill="#122418">A</text>
-
+  
   </svg>
-
+  
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#d8f3db">Commits</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#a9d7af">Hyper Committer</text>
-          <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#a9d7af">388pt</text>
-
+          <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#a9d7af">393pt</text>
+          
     <style>
     @keyframes CommitsRankAnimation {
       from {
         width: 0px;
       }
       to {
-        width: 50.13px;
+        width: 51.47px;
       }
     }
     #Commits-rank-progress{
@@ -112,8 +114,9 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
       height="3.2"
       fill="#8fd392"
     />
-
+  
         </svg>
+        
         <svg
           x="120"
           y="0"
@@ -134,33 +137,33 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             stroke-opacity="0"
             fill-opacity="1"
           />
-
-
-
+          
+  
+  
   <defs>
     <linearGradient id="B" gradientTransform="rotate(45)">
-
+    
     <stop offset="0%" stop-color="#5b9469"/>
     <stop offset="70%" stop-color="#5b9469"/>
     <stop offset="100%" stop-color="#5b9469"/>
-
+    
     </linearGradient>
   </defs>
   <svg x="28" y="20" width="100" height="100" viewBox="0 0 30 30" fill="url(#B)" xmlns="http://www.w3.org/2000/svg">
-
+    
     <path d="M7 10h2v4H7v-4z"/>
     <path d="M10 11c0 .552-.895 1-2 1s-2-.448-2-1 .895-1 2-1 2 .448 2 1z"/>
     <path fill-rule="evenodd" d="M12.5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm-6-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0z"/>
     <path d="M3 1h10c-.495 3.467-.5 10-5 10S3.495 4.467 3 1zm0 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1H3zm2-1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1H5z"/>
     <circle cx="8" cy="6" r="4" fill="#d8f3db" />
     <text x="6" y="8" font-family="Courier, Monospace" font-size="7" fill="#122418">B</text>
-
+  
   </svg>
-
+  
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#d8f3db">Followers</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#a9d7af">Many Friends</text>
           <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#a9d7af">11pt</text>
-
+          
     <style>
     @keyframes FollowersRankAnimation {
       from {
@@ -191,8 +194,9 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
       height="3.2"
       fill="#8fd392"
     />
-
+  
         </svg>
+        
         <svg
           x="240"
           y="0"
@@ -213,33 +217,33 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             stroke-opacity="0"
             fill-opacity="1"
           />
-
-
-
+          
+  
+  
   <defs>
     <linearGradient id="B" gradientTransform="rotate(45)">
-
+    
     <stop offset="0%" stop-color="#5b9469"/>
     <stop offset="70%" stop-color="#5b9469"/>
     <stop offset="100%" stop-color="#5b9469"/>
-
+    
     </linearGradient>
   </defs>
   <svg x="28" y="20" width="100" height="100" viewBox="0 0 30 30" fill="url(#B)" xmlns="http://www.w3.org/2000/svg">
-
+    
     <path d="M7 10h2v4H7v-4z"/>
     <path d="M10 11c0 .552-.895 1-2 1s-2-.448-2-1 .895-1 2-1 2 .448 2 1z"/>
     <path fill-rule="evenodd" d="M12.5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm-6-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0z"/>
     <path d="M3 1h10c-.495 3.467-.5 10-5 10S3.495 4.467 3 1zm0 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1H3zm2-1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1H5z"/>
     <circle cx="8" cy="6" r="4" fill="#d8f3db" />
     <text x="6" y="8" font-family="Courier, Monospace" font-size="7" fill="#122418">B</text>
-
+  
   </svg>
-
+  
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#d8f3db">Experience</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#a9d7af">Junior Dev</text>
           <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#a9d7af">10pt</text>
-
+          
     <style>
     @keyframes ExperienceRankAnimation {
       from {
@@ -270,8 +274,9 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
       height="3.2"
       fill="#8fd392"
     />
-
+  
         </svg>
+        
         <svg
           x="360"
           y="0"
@@ -292,33 +297,33 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             stroke-opacity="0"
             fill-opacity="1"
           />
-
-
-
+          
+  
+  
   <defs>
     <linearGradient id="C" gradientTransform="rotate(45)">
-
+    
       <stop offset="0%" stop-color="#4a7056"/>
       <stop offset="50%" stop-color="#4a7056"/>
       <stop offset="100%" stop-color="#4a7056"/>
-
+  
     </linearGradient>
   </defs>
   <svg x="28" y="20" width="100" height="100" viewBox="0 0 30 30" fill="url(#C)" xmlns="http://www.w3.org/2000/svg">
-
+    
     <path d="M7 10h2v4H7v-4z"/>
     <path d="M10 11c0 .552-.895 1-2 1s-2-.448-2-1 .895-1 2-1 2 .448 2 1z"/>
     <path fill-rule="evenodd" d="M12.5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm-6-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0z"/>
     <path d="M3 1h10c-.495 3.467-.5 10-5 10S3.495 4.467 3 1zm0 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1H3zm2-1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1H5z"/>
     <circle cx="8" cy="6" r="4" fill="#d8f3db" />
     <text x="6" y="8" font-family="Courier, Monospace" font-size="7" fill="#101c14">C</text>
-
+  
   </svg>
-
+  
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#d8f3db">PullRequest</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#a9d7af">First Pull</text>
           <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#a9d7af">3pt</text>
-
+          
     <style>
     @keyframes PullRequestRankAnimation {
       from {
@@ -349,8 +354,9 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
       height="3.2"
       fill="#8fd392"
     />
-
+  
         </svg>
+        
         <svg
           x="480"
           y="0"
@@ -371,33 +377,33 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             stroke-opacity="0"
             fill-opacity="1"
           />
-
-
-
+          
+  
+  
   <defs>
     <linearGradient id="C" gradientTransform="rotate(45)">
-
+    
       <stop offset="0%" stop-color="#4a7056"/>
       <stop offset="50%" stop-color="#4a7056"/>
       <stop offset="100%" stop-color="#4a7056"/>
-
+  
     </linearGradient>
   </defs>
   <svg x="28" y="20" width="100" height="100" viewBox="0 0 30 30" fill="url(#C)" xmlns="http://www.w3.org/2000/svg">
-
+    
     <path d="M7 10h2v4H7v-4z"/>
     <path d="M10 11c0 .552-.895 1-2 1s-2-.448-2-1 .895-1 2-1 2 .448 2 1z"/>
     <path fill-rule="evenodd" d="M12.5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm-6-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0z"/>
     <path d="M3 1h10c-.495 3.467-.5 10-5 10S3.495 4.467 3 1zm0 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1H3zm2-1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1H5z"/>
     <circle cx="8" cy="6" r="4" fill="#d8f3db" />
     <text x="6" y="8" font-family="Courier, Monospace" font-size="7" fill="#101c14">C</text>
-
+  
   </svg>
-
+  
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#d8f3db">Issues</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#a9d7af">First Issue</text>
           <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#a9d7af">2pt</text>
-
+          
     <style>
     @keyframes IssuesRankAnimation {
       from {
@@ -428,8 +434,9 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
       height="3.2"
       fill="#8fd392"
     />
-
+  
         </svg>
+        
         <svg
           x="600"
           y="0"
@@ -450,33 +457,33 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
             stroke-opacity="0"
             fill-opacity="1"
           />
-
-
-
+          
+  
+  
   <defs>
     <linearGradient id="?" gradientTransform="rotate(45)">
-
+    
       <stop offset="0%" stop-color="#4a7056"/>
       <stop offset="50%" stop-color="#4a7056"/>
       <stop offset="100%" stop-color="#4a7056"/>
-
+  
     </linearGradient>
   </defs>
   <svg x="28" y="20" width="100" height="100" viewBox="0 0 30 30" fill="url(#?)" xmlns="http://www.w3.org/2000/svg">
-
+    
     <path d="M7 10h2v4H7v-4z"/>
     <path d="M10 11c0 .552-.895 1-2 1s-2-.448-2-1 .895-1 2-1 2 .448 2 1z"/>
     <path fill-rule="evenodd" d="M12.5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0zm-6-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-3 2a3 3 0 1 1 6 0 3 3 0 0 1-6 0z"/>
     <path d="M3 1h10c-.495 3.467-.5 10-5 10S3.495 4.467 3 1zm0 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1H3zm2-1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1H5z"/>
     <circle cx="8" cy="6" r="4" fill="#d8f3db" />
     <text x="6" y="8" font-family="Courier, Monospace" font-size="7" fill="#101c14">?</text>
-
+  
   </svg>
-
+  
           <text x="50%" y="18" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="13" fill="#d8f3db">Reviews</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10.5" fill="#a9d7af">Unknown</text>
           <text x="50%" y="97" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-weight="bold" font-size="10" fill="#a9d7af">0pt</text>
-
+          
     <style>
     @keyframes ReviewsRankAnimation {
       from {
@@ -507,6 +514,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
       height="3.2"
       fill="#8fd392"
     />
-
+  
         </svg>
-</svg>
+        
+    </svg>
