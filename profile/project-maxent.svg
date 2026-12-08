@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
   <title id="title">Habitat suitability</title>
   <desc id="desc">Geospatial ML with MaxEnt. View research.</desc>
-  <rect x="1" y="1" width="290" height="130" fill="#172218" stroke="#53684b"/>
-  <rect x="19" y="17" width="38" height="35" fill="#263727" stroke="#b9d68a" stroke-opacity=".5"/>
+  <rect x="1" y="1" width="290" height="130" rx="4" fill="#172218" stroke="#53684b"/>
+  <rect x="19" y="17" width="38" height="35" rx="3" fill="#263727" stroke="#b9d68a" stroke-opacity=".5"/>
   <g transform="translate(20 18) scale(.68)" fill="none" stroke="#b9d68a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="m10 31 12-17 7 9 6-5 10 13M14 37h27m-22-9 3 3 4-5"/><circle cx="35" cy="13" r="2.5"/>
   </g>

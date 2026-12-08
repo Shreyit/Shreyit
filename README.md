@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/header.svg" width="960" alt="Shreyit Sinha · AI and MLOps · LLM evaluation, render automation, and geospatial ML" />
+  <img src="./profile/profile-header.svg" width="960" alt="Shreyit Sinha · AI and MLOps · LLM evaluation, render automation, and geospatial ML" />
 </p>
 
 <p align="center">
@@ -155,5 +155,5 @@
 </p>
 
 <p align="center">
-  <img src="./profile/footer.svg" width="960" alt="" />
+  <img src="./profile/profile-footer.svg" width="960" alt="" />
 </p>

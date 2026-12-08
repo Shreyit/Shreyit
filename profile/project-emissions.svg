@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
   <title id="title">Emissions Dashboard</title>
   <desc id="desc">Egypt’s CO₂ and climate data. View repository.</desc>
-  <rect x="1" y="1" width="290" height="130" fill="#172218" stroke="#53684b"/>
-  <rect x="19" y="17" width="38" height="35" fill="#263727" stroke="#edb47e" stroke-opacity=".5"/>
+  <rect x="1" y="1" width="290" height="130" rx="4" fill="#172218" stroke="#53684b"/>
+  <rect x="19" y="17" width="38" height="35" rx="3" fill="#263727" stroke="#edb47e" stroke-opacity=".5"/>
   <g transform="translate(20 18) scale(.68)" fill="none" stroke="#edb47e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 12v24h31M18 30v-5m8 5V18m8 12V13m8 17V21"/>
   </g>

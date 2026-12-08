@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
   <title id="title">Tourism Vulnerability</title>
   <desc id="desc">Mapping tourism risk in Nainital. View repository.</desc>
-  <rect x="1" y="1" width="290" height="130" fill="#172218" stroke="#53684b"/>
-  <rect x="19" y="17" width="38" height="35" fill="#263727" stroke="#e7d280" stroke-opacity=".5"/>
+  <rect x="1" y="1" width="290" height="130" rx="4" fill="#172218" stroke="#53684b"/>
+  <rect x="19" y="17" width="38" height="35" rx="3" fill="#263727" stroke="#e7d280" stroke-opacity=".5"/>
   <g transform="translate(20 18) scale(.68)" fill="none" stroke="#e7d280" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="m10 16 10-4 12 4 10-4v22l-10 4-12-4-10 4V16Zm10-4v22m12-18v22"/><path d="m14 28 2-3m8 1 4-4m8 6 2-3"/>
   </g>

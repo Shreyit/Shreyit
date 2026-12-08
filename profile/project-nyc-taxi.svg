@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="292" height="140" viewBox="0 0 292 140" role="img" aria-labelledby="title desc">
   <title id="title">NYC Taxi ML</title>
   <desc id="desc">Predict trip duration and fare. View repository.</desc>
-  <rect x="1" y="1" width="290" height="130" fill="#172218" stroke="#53684b"/>
-  <rect x="19" y="17" width="38" height="35" fill="#263727" stroke="#b9d68a" stroke-opacity=".5"/>
+  <rect x="1" y="1" width="290" height="130" rx="4" fill="#172218" stroke="#53684b"/>
+  <rect x="19" y="17" width="38" height="35" rx="3" fill="#263727" stroke="#b9d68a" stroke-opacity=".5"/>
   <g transform="translate(20 18) scale(.68)" fill="none" stroke="#b9d68a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 32v-9l5-9h22l5 9v9H10Zm0-9h32M15 32v4m22-4v4M22 14v-4h8v4"/><path d="M15 27h2m18 0h2"/>
   </g>
