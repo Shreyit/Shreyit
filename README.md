@@ -8,7 +8,7 @@
   <a href="#connect"><img src="./profile/nav-connect.svg" width="97" height="36" alt="Connect" /></a>
 </p>
 
-## Selected Projects
+<h2 align="center">Selected Projects</h2>
 
 <p align="center">
   <a href="https://github.com/Shreyit/nyc-taxi-ml"><img src="./profile/project-nyc-taxi.svg" width="260" alt="NYC Taxi ML · Predict trip duration and fare" /></a>
@@ -22,7 +22,7 @@
   <a href="https://sankhya-timeline.vercel.app/"><img src="./profile/project-sankhya.svg" width="260" alt="Open Sankhya Timeline · Festival site and recap archive" /></a>
 </p>
 
-## Technologies
+<h2 align="center">Technologies</h2>
 
 <p align="center">
   <b>Languages</b><br/>
