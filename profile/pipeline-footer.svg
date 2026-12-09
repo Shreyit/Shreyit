@@ -38,9 +38,17 @@
       <rect x="-89" y="-13" width="178" height="26" rx="4" fill="#211823" stroke="currentColor"/>
       <text y="5" fill="currentColor">$ git log --oneline</text>
     </g>
-    <g id="python" color="#89b4fa">
-      <rect x="-99" y="-13" width="198" height="26" rx="4" fill="#141d2b" stroke="currentColor"/>
-      <text y="5" fill="currentColor">$ python -m venv .venv</text>
+    <g id="uv" color="#89b4fa">
+      <rect x="-48" y="-13" width="96" height="26" rx="4" fill="#141d2b" stroke="currentColor"/>
+      <text y="5" fill="currentColor">$ uv venv</text>
+    </g>
+    <g id="ruff" color="#fab387">
+      <rect x="-68" y="-13" width="136" height="26" rx="4" fill="#261b17" stroke="currentColor"/>
+      <text y="5" fill="currentColor">$ ruff check .</text>
+    </g>
+    <g id="pytest" color="#94e2d5">
+      <rect x="-57" y="-13" width="114" height="26" rx="4" fill="#142421" stroke="currentColor"/>
+      <text y="5" fill="currentColor">$ pytest -q</text>
     </g>
     <style>
       .pulse { animation: travel 15s linear infinite; }
@@ -63,16 +71,20 @@
 
     <g text-anchor="middle" font-family="monospace" font-size="14" font-weight="600">
       <g class="moving">
-        <g><use href="#sudo"/><animateMotion dur="28s" begin="-3s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
-        <g><use href="#brew"/><animateMotion dur="28s" begin="-10s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
-        <g><use href="#git"/><animateMotion dur="28s" begin="-17s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
-        <g><use href="#python"/><animateMotion dur="28s" begin="-24s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#sudo"/><animateMotion dur="36s" begin="-3s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#brew"/><animateMotion dur="36s" begin="-9s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#git"/><animateMotion dur="36s" begin="-15s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#uv"/><animateMotion dur="36s" begin="-21s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#ruff"/><animateMotion dur="36s" begin="-27s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
+        <g><use href="#pytest"/><animateMotion dur="36s" begin="-33s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></g>
       </g>
       <g class="stationary">
-        <use href="#sudo" x="110" y="87"/>
-        <use href="#brew" x="385" y="45"/>
-        <use href="#git" x="635" y="89"/>
-        <use href="#python" x="858" y="45"/>
+        <use href="#sudo" x="68" y="87"/>
+        <use href="#brew" x="235" y="87"/>
+        <use href="#git" x="433" y="45"/>
+        <use href="#uv" x="589" y="89"/>
+        <use href="#ruff" x="730" y="89"/>
+        <use href="#pytest" x="884" y="45"/>
       </g>
     </g>
   </g>

@@ -142,8 +142,9 @@
   <a href="mailto:sinhashreyit@gmail.com"><img src="./profile/email.svg" width="42" height="42" alt="Email" /></a>
   <a href="https://linkedin.com/in/shreyit-sinha"><img src="./profile/linkedin.svg" width="42" height="42" alt="LinkedIn" /></a>
   <a href="https://x.com/sinhashreyit"><img src="./profile/x.svg" width="42" height="42" alt="X" /></a>
+  <img src="./profile/discord.svg" width="104" height="42" alt="Discord username: shreyit" />
 </p>
 
 <p align="center">
-  <img src="./profile/pipeline-footer.svg" width="960" alt="Animated shell commands for sudo, Homebrew, Git, and Python" />
+  <img src="./profile/pipeline-footer.svg" width="960" alt="Animated shell commands for sudo, Homebrew, Git, uv, Ruff, and pytest" />
 </p>
