@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="28" viewBox="0 0 111 28" role="img" aria-labelledby="title">
+  <title id="title">Power BI</title>
+  <rect width="111" height="28" rx="2" fill="#F2C811"/>
+  <g color="#151521">
+    <g transform="translate(7 5)" color="inherit"><path d="M3 10h3v8H3zm5-4h3v12H8zm5-4h3v16h-3z" fill="currentColor"/></g>
+    <text x="30" y="18" fill="#151521" font-family="Verdana, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9">POWER BI</text>
+  </g>
+</svg>

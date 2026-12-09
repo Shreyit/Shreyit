@@ -27,81 +27,81 @@
 <p align="center">
   <b>Languages</b><br/>
 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&amp;logo=r&amp;logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=c%2B%2B&amp;logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Java-B07219?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+  <img src="./profile/technology/python.svg" width="98" height="28" alt="Python" />
+  <img src="./profile/technology/r.svg" width="52" height="28" alt="R" />
+  <img src="./profile/technology/cpp.svg" width="72" height="28" alt="C++" />
+  <img src="./profile/technology/sql.svg" width="69" height="28" alt="SQL" />
+  <img src="./profile/technology/typescript.svg" width="126" height="28" alt="TypeScript" />
+  <img src="./profile/technology/bash.svg" width="79" height="28" alt="Bash" />
+  <img src="./profile/technology/java.svg" width="77" height="28" alt="Java" />
 </p>
 
 <p align="center">
   <b>Data &amp; ML</b><br/>
 
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-0E7C7B?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/SHAP-FF6F00?style=for-the-badge" alt="SHAP" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-C65F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-C84D1D?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&amp;logo=duckdb&amp;logoColor=black" alt="DuckDB" />
+  <img src="./profile/technology/pandas.svg" width="97" height="28" alt="Pandas" />
+  <img src="./profile/technology/numpy.svg" width="90" height="28" alt="NumPy" />
+  <img src="./profile/technology/scikit-learn.svg" width="140" height="28" alt="scikit-learn" />
+  <img src="./profile/technology/xgboost.svg" width="88" height="28" alt="XGBoost" />
+  <img src="./profile/technology/lightgbm.svg" width="96" height="28" alt="LightGBM" />
+  <img src="./profile/technology/shap.svg" width="61" height="28" alt="SHAP" />
+  <img src="./profile/technology/pytorch.svg" width="105" height="28" alt="PyTorch" />
+  <img src="./profile/technology/tensorflow.svg" width="134" height="28" alt="TensorFlow" />
+  <img src="./profile/technology/apache-spark.svg" width="145" height="28" alt="Apache Spark" />
+  <img src="./profile/technology/duckdb.svg" width="98" height="28" alt="DuckDB" />
 </p>
 
 <p align="center">
   <b>GenAI / LLM</b><br/>
 
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LLM%20Evaluation-00CED1?style=for-the-badge" alt="LLM Evaluation" />
-  <img src="https://img.shields.io/badge/Vector%20DBs-6A5ACD?style=for-the-badge" alt="Vector DBs" />
+  <img src="./profile/technology/rag.svg" width="53" height="28" alt="RAG" />
+  <img src="./profile/technology/langchain.svg" width="123" height="28" alt="LangChain" />
+  <img src="./profile/technology/llm-evaluation.svg" width="142" height="28" alt="LLM Evaluation" />
+  <img src="./profile/technology/vector-dbs.svg" width="109" height="28" alt="Vector DBs" />
 </p>
 
 <p align="center">
   <b>Backend &amp; Data Stores</b><br/>
 
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-A91D22?style=for-the-badge" alt="Microsoft SQL Server" />
+  <img src="./profile/technology/flask.svg" width="85" height="28" alt="Flask" />
+  <img src="./profile/technology/fastapi.svg" width="100" height="28" alt="FastAPI" />
+  <img src="./profile/technology/postgresql.svg" width="130" height="28" alt="PostgreSQL" />
+  <img src="./profile/technology/mongodb.svg" width="111" height="28" alt="MongoDB" />
+  <img src="./profile/technology/redis.svg" width="85" height="28" alt="Redis" />
+  <img src="./profile/technology/microsoft-sql-server.svg" width="208" height="28" alt="Microsoft SQL Server" />
 </p>
 
 <p align="center">
   <b>Infra &amp; DevOps</b><br/>
 
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="CI/CD" />
+  <img src="./profile/technology/aws.svg" width="73" height="28" alt="AWS" />
+  <img src="./profile/technology/docker.svg" width="97" height="28" alt="Docker" />
+  <img src="./profile/technology/linux.svg" width="85" height="28" alt="Linux" />
+  <img src="./profile/technology/git.svg" width="67" height="28" alt="Git" />
+  <img src="./profile/technology/ci-cd.svg" width="84" height="28" alt="CI/CD" />
 </p>
 
 <p align="center">
   <b>Visualization &amp; GIS</b><br/>
 
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&amp;logo=tableau&amp;logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&amp;logo=qgis&amp;logoColor=white" alt="QGIS" />
-  <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge" alt="ArcGIS" />
-  <img src="https://img.shields.io/badge/Spatial%20Analysis-3CB371?style=for-the-badge" alt="Spatial Analysis" />
+  <img src="./profile/technology/power-bi.svg" width="111" height="28" alt="Power BI" />
+  <img src="./profile/technology/tableau.svg" width="103" height="28" alt="Tableau" />
+  <img src="./profile/technology/matplotlib.svg" width="128" height="28" alt="Matplotlib" />
+  <img src="./profile/technology/qgis.svg" width="77" height="28" alt="QGIS" />
+  <img src="./profile/technology/arcgis.svg" width="76" height="28" alt="ArcGIS" />
+  <img src="./profile/technology/spatial-analysis.svg" width="154" height="28" alt="Spatial Analysis" />
 </p>
 
 <p align="center">
   <b>Research &amp; Automation</b><br/>
 
-  <img src="https://img.shields.io/badge/Web%20Scraping-4B0082?style=for-the-badge" alt="Web Scraping" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Workflow%20Automation-708090?style=for-the-badge" alt="Workflow Automation" />
-  <img src="https://img.shields.io/badge/Survey%20Design-20B2AA?style=for-the-badge" alt="Survey Design" />
-  <img src="https://img.shields.io/badge/Field%20Research-6B8E23?style=for-the-badge" alt="Field Research" />
-  <img src="https://img.shields.io/badge/VOSviewer-483D8B?style=for-the-badge" alt="VOSviewer" />
-  <img src="https://img.shields.io/badge/ATLAS.ti-B22222?style=for-the-badge" alt="ATLAS.ti" />
+  <img src="./profile/technology/web-scraping.svg" width="129" height="28" alt="Web Scraping" />
+  <img src="./profile/technology/n8n.svg" width="71" height="28" alt="n8n" />
+  <img src="./profile/technology/workflow-automation.svg" width="199" height="28" alt="Workflow Automation" />
+  <img src="./profile/technology/survey-design.svg" width="134" height="28" alt="Survey Design" />
+  <img src="./profile/technology/field-research.svg" width="139" height="28" alt="Field Research" />
+  <img src="./profile/technology/vosviewer.svg" width="106" height="28" alt="VOSviewer" />
+  <img src="./profile/technology/atlas-ti.svg" width="86" height="28" alt="ATLAS.ti" />
 </p>
 
 ## GitHub Activity

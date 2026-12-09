@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="28" viewBox="0 0 90 28" role="img" aria-labelledby="title">
+  <title id="title">NumPy</title>
+  <rect width="90" height="28" rx="2" fill="#013243"/>
+  <g color="#ffffff">
+    <path d="M17.01 6 19.6 7.3 17.12 8.63 14.45 7.28ZM13.21 7.9 15.87 9.25 13.01 10.75 10.26 9.37ZM20.84 7.92 23.73 9.37 21.15 10.66 18.34 9.24ZM17.1 9.87 19.91 11.28 17 12.75 14.24 11.36ZM9.51 10.16Q10.87 10.85 11.34 11.1Q11.52 11.22 11.53 11.25L14.36 17.25V12.65L16.47 13.72V21.96Q14.89 21.02 14.53 20.78Q14.26 20.59 13.98 20.03L11.39 15.05V19.29L9.51 18.29ZM24.49 10.28V13.77L21.8 15.12V11.62ZM20.71 12.16 20.72 15.66 17.58 17.22V13.72ZM24.49 15.01V18.56L21.8 19.89V16.35ZM20.72 16.9V20.44L17.58 22V18.46Z" fill="currentColor"/>
+    <text x="30" y="18" fill="#ffffff" font-family="Verdana, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9">NUMPY</text>
+  </g>
+</svg>

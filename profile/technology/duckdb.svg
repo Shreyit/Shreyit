@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="28" viewBox="0 0 98 28" role="img" aria-labelledby="title">
+  <title id="title">DuckDB</title>
+  <rect width="98" height="28" rx="2" fill="#FFF000"/>
+  <g color="#151521">
+    <g transform="translate(7 5)" color="inherit"><path fill="currentColor" fill-rule="evenodd" d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM11 10a3 3 0 1 0-6 0 3 3 0 0 0 6 0Zm1.5-1a1 1 0 1 0 0 2h2.7a1 1 0 1 0 0-2Z"/></g>
+    <text x="30" y="18" fill="#151521" font-family="Verdana, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9">DUCKDB</text>
+  </g>
+</svg>

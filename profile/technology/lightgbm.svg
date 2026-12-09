@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28" role="img" aria-labelledby="title">
+  <title id="title">LightGBM</title>
+  <rect width="96" height="28" rx="2" fill="#9ACD32"/>
+  <g color="#151521">
+    <text x="12" y="18" fill="#151521" font-family="Verdana, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9">LIGHTGBM</text>
+  </g>
+</svg>
