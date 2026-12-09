@@ -42,7 +42,7 @@
       <stop offset=".78" stop-color="#f5c2e7"/>
       <stop offset="1" stop-color="#f9e2af"/>
     </linearGradient>
-    <path id="track" d="M-48 243H155l29-29h174l29 29h185l29-29h175l29 29H1008"/>
+    <path id="track" d="M-48 243H155l29-29h174l29 29h185l29-29h175l29 29H1008" pathLength="1000"/>
     <filter id="grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
       <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="2" seed="11"/>
       <feColorMatrix type="matrix" values="0 0 0 0 .68  0 0 0 0 .91  0 0 0 0 .70  .25 .25 .25 0 0"/>
@@ -91,12 +91,21 @@
 
     <style>
       .pulse { animation: travel 12s linear infinite; }
+      .trail { --offset: 50px; }
+      .junction { animation: activate 12s ease-out infinite; }
       .stationary { display: none; }
-      @keyframes travel { to { stroke-dashoffset: -720; } }
+      @keyframes travel {
+        from { stroke-dashoffset: var(--offset, 0px); }
+        to { stroke-dashoffset: calc(var(--offset, 0px) - 1000px); }
+      }
+      @keyframes activate {
+        0%, 8%, 100% { opacity: .32; }
+        2.5% { opacity: 1; }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .moving { display: none; }
+        .moving, .pulse { display: none; }
         .stationary { display: inline; }
-        .pulse { animation: none; }
+        .junction { animation: none; opacity: .42; }
       }
     </style>
   </defs>
@@ -112,7 +121,13 @@
     <use href="#channel-shape" fill="url(#channel-texture)"/>
     <path d="M0 223H155l29-29h174l29 29h185l29-29h175l29 29H960M0 263h155l29-29h174l29 29h185l29-29h175l29 29h155" fill="none" stroke="url(#light)" stroke-opacity=".84" stroke-width="1.5" stroke-linejoin="round"/>
     <use href="#track" fill="none" stroke="url(#light)" stroke-opacity=".25"/>
-    <use class="pulse" href="#track" fill="none" stroke="url(#light)" stroke-width="2.5" stroke-dasharray="18 162" stroke-linecap="round"/>
+    <use class="pulse trail" href="#track" fill="none" stroke="url(#light)" stroke-opacity=".23" stroke-width="7" stroke-dasharray="76 924" stroke-linecap="round" stroke-linejoin="round"/>
+    <use class="pulse" href="#track" fill="none" stroke="url(#light)" stroke-width="2.5" stroke-dasharray="26 974" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#101a24" stroke-width="1.5">
+      <circle class="junction" cx="260" cy="214" r="3.5" stroke="#94e2d5" style="animation-delay: -9s"/>
+      <circle class="junction" cx="480" cy="243" r="3.5" stroke="#89b4fa" style="animation-delay: -6.45s"/>
+      <circle class="junction" cx="700" cy="214" r="3.5" stroke="#f5c2e7" style="animation-delay: -3.9s"/>
+    </g>
 
     <g text-anchor="middle" font-family="system-ui, sans-serif">
       <text x="480" y="60" font-size="19" font-weight="700" letter-spacing="3" fill="#a6e3a1">AI / MLOPS</text>
