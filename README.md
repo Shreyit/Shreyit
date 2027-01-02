@@ -42,11 +42,7 @@
   <img src="./profile/technology/pandas.svg" width="97" height="28" alt="Pandas" />
   <img src="./profile/technology/numpy.svg" width="90" height="28" alt="NumPy" />
   <img src="./profile/technology/scikit-learn.svg" width="140" height="28" alt="scikit-learn" />
-  <img src="./profile/technology/xgboost.svg" width="88" height="28" alt="XGBoost" />
-  <img src="./profile/technology/lightgbm.svg" width="96" height="28" alt="LightGBM" />
-  <img src="./profile/technology/shap.svg" width="61" height="28" alt="SHAP" />
   <img src="./profile/technology/pytorch.svg" width="105" height="28" alt="PyTorch" />
-  <img src="./profile/technology/tensorflow.svg" width="134" height="28" alt="TensorFlow" />
   <img src="./profile/technology/apache-spark.svg" width="145" height="28" alt="Apache Spark" />
   <img src="./profile/technology/duckdb.svg" width="98" height="28" alt="DuckDB" />
 </p>
@@ -63,12 +59,10 @@
 <p align="center">
   <b>Backend &amp; Data Stores</b><br/>
 
-  <img src="./profile/technology/flask.svg" width="85" height="28" alt="Flask" />
   <img src="./profile/technology/fastapi.svg" width="100" height="28" alt="FastAPI" />
   <img src="./profile/technology/postgresql.svg" width="130" height="28" alt="PostgreSQL" />
   <img src="./profile/technology/mongodb.svg" width="111" height="28" alt="MongoDB" />
   <img src="./profile/technology/redis.svg" width="85" height="28" alt="Redis" />
-  <img src="./profile/technology/microsoft-sql-server.svg" width="208" height="28" alt="Microsoft SQL Server" />
 </p>
 
 <p align="center">
